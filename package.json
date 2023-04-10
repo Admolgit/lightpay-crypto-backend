@@ -4,10 +4,10 @@
   "private": true,
   "type": "commonjs",
   "scripts": {
-    "start": "nodemon ./bin/www",
-    "build": "tsc --watch",
+    "start": "node init && nodemon ./bin/www",
+    "build": "node init && tsc --watch",
     "db": "ts-node src/db/postgres.ts",
-    "dev": "tsnd --respawn src/db/postgres.ts",
+    "dev": "node init && tsnd --respawn src/db/postgres.ts",
     "docker": "docker-compose up",
     "lint": "eslint . --ext .ts",
     "migrate": "node-pg-migrate",
